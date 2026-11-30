@@ -12,3 +12,4 @@ df=df.fillna({
     "Remote_Work":df["Remote_Work"].mode()[0],
 })
 print(df.isnull().sum())
+df.to_csv("cleaned_csv.csv",index=False)
